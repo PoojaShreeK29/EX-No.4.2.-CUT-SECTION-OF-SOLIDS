@@ -12,7 +12,9 @@ To create the solid model from given drawing and section the solid model
 
 ## PROCEDURE:
 1.Select front view and create sketch.
-Draw a line with dimension 1.501mm from the origin.
+Draw a line with dimension 1.501mm from the origin. <br>
+<img width="260" height="431" alt="Screenshot 2026-12-01 133916" src="https://github.com/user-attachments/assets/0a15ee2c-11e4-41b1-9141-cf3f591e8434" />
+
 
 2.	create a circle with diameter 2.113mm and draw a line from the centre of the circle towards left.
 
@@ -27,10 +29,15 @@ The distance between the slanting line and bottom line is 0.148mm.
 
 
 6.	Trim the excess part and select finish sketch .
-Choose revolve option and revolve it around 360deg.
+Choose revolve option and revolve it around 360deg. <br>
+<img width="237" height="387" alt="Screenshot 2026-12-01 134024" src="https://github.com/user-attachments/assets/b4d23177-6044-4b3f-bcad-dd0e541dc934" />
 
 7.Use extrude option to convert 3D model from sketch. After revolving select design and drawing from design and place the front view , top view and
-side view.
+side view. <br>
+<img width="262" height="102" alt="Screenshot 2026-11-30 161433" src="https://github.com/user-attachments/assets/f2d9c4b1-6081-4c4e-b23e-d05ee5e03ba0" /> <br>
+<img width="395" height="762" alt="Screenshot 2026-12-01 134151" src="https://github.com/user-attachments/assets/d16e0214-7ab4-4011-809d-08d09e70ac59" />
+
+
 
  
 ## SKETCH:
