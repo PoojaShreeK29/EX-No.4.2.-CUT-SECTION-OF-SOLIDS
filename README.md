@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 17.11.2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,34 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.Select front view and create sketch.
+Draw a line with dimension 1.501mm from the origin.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2.	create a circle with diameter 2.113mm and draw a line from the centre of the circle towards left.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.	Draw a line outside from circle with dimension 0.148mm.make another circle extending upto the line.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4.Draw a bottom line with dimension 1.366mm.
+create slanting line from the bottom line and extend it upward with the circle .
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+5.	The distance between that line and 1.501mm line is 0.123mm.
+The distance between the slanting line and bottom line is 0.148mm.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+6.	Trim the excess part and select finish sketch .
+Choose revolve option and revolve it around 360deg.
 
-7.Use extrude option to convert 3D model from sketch
+7.Use extrude option to convert 3D model from sketch. After revolving select design and drawing from design and place the front view , top view and
+side view.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
  
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+## SKETCH:
+<img width="582" height="627" alt="Screenshot 2026-11-17 161342" src="https://github.com/user-attachments/assets/acc79e54-8cd8-495b-afe9-b391d54bd686" />
 
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1030" height="767" alt="Screenshot 2026-11-17 161032" src="https://github.com/user-attachments/assets/4b5ad5a6-1c6f-4e2a-989d-727347469a49" />
 
 
 ## RESULT:
